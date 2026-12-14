@@ -1,0 +1,4 @@
+* -text
+*.cs diff
+*.ps1 diff
+*.md diff

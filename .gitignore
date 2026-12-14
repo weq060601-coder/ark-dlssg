@@ -1,0 +1,9 @@
+/dist/
+*.dll
+*.ini
+*.exe
+*.zip
+*.pdb
+*.png
+*.log
+*.tmp
